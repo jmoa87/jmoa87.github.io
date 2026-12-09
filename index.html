@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Titan Estudios</title>
+  <meta name="description" content="José María Ortega · Titan Estudios: desarrollador de apps y juegos nativos para iPhone, Apple Watch y Android, y de webs a medida. Hop Survival, Wkit, Crono Delivery, Stop400, Watch Calculator 87, Padel Score 87.">
+  <meta property="og:title" content="José María Ortega · Titan Estudios">
+  <meta property="og:description" content="La tecnología tiene que simplificar y ayudar, no complicar. Apps nativas para iPhone, Apple Watch y Android, y webs a medida.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#12152A">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Nunito:wght@600;700;800&family=M+PLUS+Rounded+1c:wght@500;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/estilo.css?v=1">
+</head>
+<body>
+  <a class="saltar" href="#apps">Apps</a>
+
+  <header class="cabecera">
+    <div class="caja cabecera-fila">
+      <a class="marca" href="#inicio" aria-label="Titan Estudios">
+        <img src="assets/logo.svg" alt="" width="38" height="38">
+        <span>Titan <b>Estudios</b></span>
+      </a>
+      <nav class="menu" aria-label="Menú">
+        <a href="#apps" data-t="nav.apps">Apps</a>
+        <a href="#webs" data-t="nav.webs">Webs</a>
+        <a href="#nosotros" data-t="nav.nosotros">Nosotros</a>
+        <a href="#contacto" data-t="nav.contacto">Contacto</a>
+      </nav>
+      <div class="idioma">
+        <button class="idioma-boton" type="button" aria-haspopup="listbox" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+          <span class="idioma-actual">ES</span>
+        </button>
+        <ul class="idioma-lista" role="listbox" hidden>
+          <li><button type="button" data-lang="es">Español</button></li>
+          <li><button type="button" data-lang="en">English</button></li>
+          <li><button type="button" data-lang="fr">Français</button></li>
+          <li><button type="button" data-lang="it">Italiano</button></li>
+          <li><button type="button" data-lang="de">Deutsch</button></li>
+          <li><button type="button" data-lang="ja">日本語</button></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+      <canvas class="estrellas" aria-hidden="true"></canvas>
+      <div class="caja hero-rejilla">
+        <div class="hero-texto">
+          <p class="etiqueta" data-t="hero.etiqueta">José María Ortega · Titan Estudios</p>
+          <h1 data-t="hero.titulo">La tecnología tiene que simplificar y ayudar, no complicar.</h1>
+          <p class="hero-sub" data-t="hero.texto"></p>
+          <div class="hero-botones">
+            <a class="boton principal" href="#apps" data-t="hero.boton">Ver mis apps</a>
+            <a class="boton secundario" href="#contacto" data-t="hero.boton2">Contactar</a>
+          </div>
+          <dl class="datos">
+            <div><dt><span class="contador" data-hasta="500">500</span>K+</dt><dd data-t="dato.descargas"></dd></div>
+            <div><dt><span class="contador" data-hasta="15">15</span>+</dt><dd data-t="dato.anios"></dd></div>
+            <div><dt><span class="contador" data-hasta="8">8</span></dt><dd data-t="dato.apps"></dd></div>
+          </dl>
+        </div>
+        <div class="hero-iconos" aria-hidden="true">
+          <div class="orbita">
+            <img src="assets/iconos/hopsurvival.png" alt="" style="--a:0">
+            <img src="assets/iconos/wkit.png" alt="" style="--a:1">
+            <img src="assets/iconos/crono.png" alt="" style="--a:2">
+            <img src="assets/iconos/stop400.png" alt="" style="--a:3">
+            <img src="assets/iconos/watchcalculator.png" alt="" style="--a:4">
+            <img src="assets/iconos/padelscore.png" alt="" style="--a:5">
+            <img src="assets/iconos/counter.png" alt="" style="--a:6">
+            <img src="assets/iconos/bambuu.png" alt="" style="--a:7">
+          </div>
+          <img class="hero-logo" src="assets/logo.svg" alt="">
+        </div>
+      </div>
+      <a class="bajar" href="#apps" aria-label="Apps"><span></span></a>
+    </section>
+
+    <section class="seccion" id="apps">
+      <div class="caja">
+        <header class="seccion-cabeza revelar">
+          <h2 data-t="apps.titulo">Mis apps</h2>
+          <p data-t="apps.texto"></p>
+          <div class="filtros" role="tablist">
+            <button type="button" class="activo" data-filtro="todas" data-t="filtro.todas">Todas</button>
+            <button type="button" data-filtro="movil" data-t="filtro.movil">iPhone y Android</button>
+            <button type="button" data-filtro="reloj" data-t="filtro.reloj">Apple Watch</button>
+          </div>
+        </header>
+        <div class="rejilla-apps">
+      <article class="app revelar" data-grupo="movil" style="--color:#FF7A1A;--retraso:0ms">
+        
+        <div class="app-cabeza">
+          <img class="app-icono" src="assets/iconos/hopsurvival.png" alt="" width="84" height="84" loading="lazy">
+          <div>
+            <h3>Hop Survival</h3>
+            <span class="app-cat" data-t="cat.juego"></span>
+          </div>
+        </div>
+        <p class="app-desc" data-t="app.hop"></p>
+        <ul class="plataformas"><li>iPhone</li><li>iPad</li><li>Android</li></ul>
+        <div class="app-botones"><a class="boton-tienda" href="https://apps.apple.com/app/hop-survival/id6836949724" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span>App Store</span></a><a class="boton-tienda" href="https://play.google.com/store/apps/details?id=com.titanestudios.hopsurvival" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="#00A0FF" d="M3.6 1.8 13.6 12 3.6 22.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1z"/><path fill="#00E676" d="M3.6 1.8 13.6 12l3.2-3.2L5 2c-.5-.3-1-.4-1.4-.2z"/><path fill="#FF3D00" d="M3.6 22.2 13.6 12l3.2 3.2L5 22c-.5.3-1 .4-1.4.2z"/><path fill="#FFC400" d="m16.8 8.8 3.8 2.2c.8.5.8 1.5 0 2l-3.8 2.2-3.2-3.2z"/></svg><span>Google Play</span></a><a class="boton-tienda web" href="https://jmoa87.github.io/hopsurvival/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18" fill="none" stroke="currentColor" stroke-width="2"/></svg><span data-t="btn.web">Web</span></a></div>
+      </article>
+      <article class="app revelar" data-grupo="movil" style="--color:#1FA3A3;--retraso:80ms">
+        
+        <div class="app-cabeza">
+          <img class="app-icono" src="assets/iconos/wkit.png" alt="" width="84" height="84" loading="lazy">
+          <div>
+            <h3>Wkit</h3>
+            <span class="app-cat" data-t="cat.productividad"></span>
+          </div>
+        </div>
+        <p class="app-desc" data-t="app.wkit"></p>
+        <ul class="plataformas"><li>iPhone</li><li>iPad</li><li>Android</li></ul>
+        <div class="app-botones"><a class="boton-tienda" href="https://apps.apple.com/app/wkit/id6819603701" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span>App Store</span></a><a class="boton-tienda" href="https://play.google.com/store/apps/details?id=com.titanestudios.wkit" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="#00A0FF" d="M3.6 1.8 13.6 12 3.6 22.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1z"/><path fill="#00E676" d="M3.6 1.8 13.6 12l3.2-3.2L5 2c-.5-.3-1-.4-1.4-.2z"/><path fill="#FF3D00" d="M3.6 22.2 13.6 12l3.2 3.2L5 22c-.5.3-1 .4-1.4.2z"/><path fill="#FFC400" d="m16.8 8.8 3.8 2.2c.8.5.8 1.5 0 2l-3.8 2.2-3.2-3.2z"/></svg><span>Google Play</span></a><a class="boton-tienda web" href="https://jmoa87.github.io/wkit-panel/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18" fill="none" stroke="currentColor" stroke-width="2"/></svg><span data-t="btn.web">Web</span></a></div>
+      </article>
+      <article class="app revelar" data-grupo="movil" style="--color:#F2642F;--retraso:160ms">
+        
+        <div class="app-cabeza">
+          <img class="app-icono" src="assets/iconos/crono.png" alt="" width="84" height="84" loading="lazy">
+          <div>
+            <h3>Crono Delivery</h3>
+            <span class="app-cat" data-t="cat.comida"></span>
+          </div>
+        </div>
+        <p class="app-desc" data-t="app.crono"></p>
+        <ul class="plataformas"><li>iPhone</li></ul>
+        <div class="app-botones"><a class="boton-tienda" href="https://apps.apple.com/app/crono-delivery/id6814410033" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span>App Store</span></a><a class="boton-tienda web" href="https://cronodelivery.com/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18" fill="none" stroke="currentColor" stroke-width="2"/></svg><span data-t="btn.web">Web</span></a></div>
+      </article>
+      <article class="app revelar" data-grupo="movil" style="--color:#E0313F;--retraso:240ms">
+        
+        <div class="app-cabeza">
+          <img class="app-icono" src="assets/iconos/stop400.png" alt="" width="84" height="84" loading="lazy">
+          <div>
+            <h3>Stop400</h3>
+            <span class="app-cat" data-t="cat.utilidades"></span>
+          </div>
+        </div>
+        <p class="app-desc" data-t="app.stop400"></p>
+        <ul class="plataformas"><li>iPhone</li><li>Android</li></ul>
+        <div class="app-botones"><a class="boton-tienda" href="https://apps.apple.com/app/stop400/id6838734676" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span>App Store</span></a><a class="boton-tienda web" href="https://jmoa87.github.io/stop400/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18" fill="none" stroke="currentColor" stroke-width="2"/></svg><span data-t="btn.web">Web</span></a></div>
+      </article>
+      <article class="app revelar" data-grupo="reloj" style="--color:#FF9F0A;--retraso:0ms">
+        
+        <div class="app-cabeza">
+          <img class="app-icono" src="assets/iconos/watchcalculator.png" alt="" width="84" height="84" loading="lazy">
+          <div>
+            <h3>Watch Calculator 87</h3>
+            <span class="app-cat" data-t="cat.utilidades"></span>
+          </div>
+        </div>
+        <p class="app-desc" data-t="app.calc"></p>
+        <ul class="plataformas"><li>Apple Watch</li></ul>
+        <div class="app-botones"><a class="boton-tienda" href="https://apps.apple.com/app/watch-calculator-87/id1271115053" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span>App Store</span></a><a class="boton-tienda web" href="https://jmoa87.github.io/watchcalculator87/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18" fill="none" stroke="currentColor" stroke-width="2"/></svg><span data-t="btn.web">Web</span></a></div>
+      </article>
+      <article class="app revelar" data-grupo="reloj" style="--color:#2F80ED;--retraso:80ms">
+        
+        <div class="app-cabeza">
+          <img class="app-icono" src="assets/iconos/padelscore.png" alt="" width="84" height="84" loading="lazy">
+          <div>
+            <h3>Padel Score 87</h3>
+            <span class="app-cat" data-t="cat.deportes"></span>
+          </div>
+        </div>
+        <p class="app-desc" data-t="app.padel"></p>
+        <ul class="plataformas"><li>Apple Watch</li></ul>
+        <div class="app-botones"><a class="boton-tienda" href="https://apps.apple.com/app/padel-score-87/id6840444421" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span>App Store</span></a><a class="boton-tienda web" href="https://jmoa87.github.io/padelscore/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18" fill="none" stroke="currentColor" stroke-width="2"/></svg><span data-t="btn.web">Web</span></a></div>
+      </article>
+      <article class="app revelar" data-grupo="reloj" style="--color:#8A4FFF;--retraso:160ms">
+        <span class="cinta" data-t="btn.pronto">Próximamente</span>
+        <div class="app-cabeza">
+          <img class="app-icono" src="assets/iconos/counter.png" alt="" width="84" height="84" loading="lazy">
+          <div>
+            <h3>Counter 87</h3>
+            <span class="app-cat" data-t="cat.utilidades"></span>
+          </div>
+        </div>
+        <p class="app-desc" data-t="app.counter"></p>
+        <ul class="plataformas"><li>Apple Watch</li></ul>
+        <div class="app-botones"><span class="boton-tienda pronto" data-t="btn.pronto">Próximamente</span><a class="boton-tienda web" href="https://jmoa87.github.io/counter87/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18" fill="none" stroke="currentColor" stroke-width="2"/></svg><span data-t="btn.web">Web</span></a></div>
+      </article>
+      <article class="app revelar" data-grupo="movil" style="--color:#2FA36B;--retraso:240ms">
+        <span class="cinta" data-t="btn.pronto">Próximamente</span>
+        <div class="app-cabeza">
+          <img class="app-icono" src="assets/iconos/bambuu.png" alt="" width="84" height="84" loading="lazy">
+          <div>
+            <h3>Bambuu</h3>
+            <span class="app-cat" data-t="cat.salud"></span>
+          </div>
+        </div>
+        <p class="app-desc" data-t="app.bambuu"></p>
+        <ul class="plataformas"><li>iPhone</li><li>Android</li></ul>
+        <div class="app-botones"><span class="boton-tienda pronto" data-t="btn.pronto">Próximamente</span><a class="boton-tienda web" href="https://jmoa87.github.io/mibambuu/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18" fill="none" stroke="currentColor" stroke-width="2"/></svg><span data-t="btn.web">Web</span></a></div>
+      </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion webs" id="webs">
+      <div class="caja">
+        <header class="seccion-cabeza revelar">
+          <p class="etiqueta" data-t="webs.etiqueta">Webs a medida</p>
+          <h2 data-t="webs.titulo">También creo webs a medida</h2>
+          <p data-t="webs.texto"></p>
+        </header>
+        <div class="webs-rejilla">
+          <article class="caso revelar">
+            <div class="caso-navegador" aria-hidden="true">
+              <div class="barra"><i></i><i></i><i></i><span>elcotodelospeques.es</span></div>
+              <div class="caso-escena">
+                <svg viewBox="0 0 400 230" preserveAspectRatio="xMidYMid slice">
+                  <defs><linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8FD3FF"/><stop offset="1" stop-color="#DFF3FF"/></linearGradient></defs>
+                  <rect width="400" height="230" fill="url(#cielo)"/>
+                  <circle cx="335" cy="52" r="26" fill="#FFD54F"/>
+                  <path d="M0 180 Q100 140 200 175 T400 165 V230 H0z" fill="#8BD17C"/>
+                  <path d="M0 200 Q120 175 230 198 T400 190 V230 H0z" fill="#5DB86A"/>
+                  <g transform="translate(150 112)"><rect x="0" y="30" width="100" height="62" rx="6" fill="#FFF6E0"/><path d="M-10 34 L50 -4 L110 34z" fill="#FF7A6B"/><rect x="40" y="58" width="20" height="34" rx="4" fill="#F4A259"/><rect x="12" y="46" width="18" height="16" rx="3" fill="#7CC6FE"/><rect x="70" y="46" width="18" height="16" rx="3" fill="#7CC6FE"/></g>
+                  <g fill="#fff" opacity=".9"><ellipse cx="70" cy="55" rx="30" ry="12"/><ellipse cx="92" cy="48" rx="20" ry="12"/><ellipse cx="230" cy="40" rx="24" ry="9"/></g>
+                  <g><circle cx="80" cy="190" r="9" fill="#FF4F8B"/><circle cx="105" cy="196" r="7" fill="#FFC53D"/><circle cx="310" cy="195" r="8" fill="#7C5CFF"/></g>
+                </svg>
+              </div>
+            </div>
+            <div class="caso-texto">
+              <p class="etiqueta pequena" data-t="caso.etiqueta">Proyecto destacado</p>
+              <h3 data-t="caso.titulo">El Coto de los Peques</h3>
+              <p data-t="caso.texto"></p>
+              <a class="boton principal pequeno" href="https://www.elcotodelospeques.es" target="_blank" rel="noopener" data-t="caso.boton">Ver la web</a>
+            </div>
+          </article>
+          <div class="servicios">
+            <div class="servicio revelar" style="--retraso:0ms"><span class="servicio-icono"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M4 20l4-1 11-11-3-3L5 16l-1 4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><h3 data-t="serv1.t"></h3><p data-t="serv1.d"></p></div>
+            <div class="servicio revelar" style="--retraso:120ms"><span class="servicio-icono"><svg viewBox="0 0 24 24" width="26" height="26"><rect x="7" y="2" width="10" height="20" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M11 18h2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><h3 data-t="serv2.t"></h3><p data-t="serv2.d"></p></div>
+            <div class="servicio revelar" style="--retraso:240ms"><span class="servicio-icono"><svg viewBox="0 0 24 24" width="26" height="26"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18" fill="none" stroke="currentColor" stroke-width="2"/></svg></span><h3 data-t="serv3.t"></h3><p data-t="serv3.d"></p></div>
+            <p class="webs-extra revelar" data-t="webs.extra"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion nosotros" id="nosotros">
+      <div class="caja nosotros-rejilla">
+        <div class="revelar">
+          <p class="etiqueta" data-t="nosotros.etiqueta">Sobre mí</p>
+          <h2 data-t="nosotros.titulo">Hola, soy José María</h2>
+          <p class="nosotros-texto" data-t="nosotros.texto"></p>
+        </div>
+        <div class="valores">
+          <div class="valor revelar" style="--retraso:0ms">
+            <span class="valor-icono"><svg viewBox="0 0 24 24" width="24" height="24"><path d="M13 2L4 14h7l-1 8 9-12h-7z" fill="currentColor"/></svg></span>
+            <h3 data-t="valor1.t"></h3><p data-t="valor1.d"></p>
+          </div>
+          <div class="valor revelar" style="--retraso:120ms">
+            <span class="valor-icono"><svg viewBox="0 0 24 24" width="24" height="24"><rect x="5" y="10" width="14" height="11" rx="2.5" fill="currentColor"/><path d="M8 10V7a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>
+            <h3 data-t="valor2.t"></h3><p data-t="valor2.d"></p>
+          </div>
+          <div class="valor revelar" style="--retraso:240ms">
+            <span class="valor-icono"><svg viewBox="0 0 24 24" width="24" height="24"><path d="M12 2l2.2 6.3L20 10l-5.8 1.7L12 18l-2.2-6.3L4 10l5.8-1.7z" fill="currentColor"/></svg></span>
+            <h3 data-t="valor3.t"></h3><p data-t="valor3.d"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion contacto" id="contacto">
+      <div class="caja estrecha revelar">
+        <img class="contacto-logo" src="assets/logo.svg" alt="" width="72" height="72">
+        <h2 data-t="contacto.titulo">¿Hablamos?</h2>
+        <p data-t="contacto.texto"></p>
+        <a class="boton principal" href="mailto:titanestudiosorg@gmail.com" data-t="contacto.boton">Escríbeme</a>
+        <a class="correo" href="mailto:titanestudiosorg@gmail.com">titanestudiosorg@gmail.com</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="caja pie-fila">
+      <span>© <span class="anio">2026</span> Titan Estudios · <span data-t="pie.texto">Hecho con cariño en España.</span></span>
+      <a href="mailto:titanestudiosorg@gmail.com">titanestudiosorg@gmail.com</a>
+    </div>
+  </footer>
+
+  <script src="assets/textos.js?v=1"></script>
+  <script src="assets/app.js?v=1"></script>
+</body>
+</html>
