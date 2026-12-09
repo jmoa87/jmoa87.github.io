@@ -302,3 +302,28 @@ h1, h2, h3 { margin: 0; font-family: var(--letra-titulo); letter-spacing: -.02em
 .marca img { width: auto; height: 40px; }
 .contacto-logo { width: auto; height: 84px; }
 .boton.pequeno { padding: 11px 22px; font-size: .98rem; }
+
+/* ---------- Carrusel de webs ---------- */
+.carrusel { padding: 22px 22px 18px; }
+.carrusel-pista {
+  display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth;
+  scrollbar-width: none; border-radius: 16px; outline: none;
+}
+.carrusel-pista::-webkit-scrollbar { display: none; }
+.diapo { flex: 0 0 100%; min-width: 0; margin: 0; scroll-snap-align: start; }
+.diapo .caso-navegador { display: block; margin: 0; text-decoration: none; }
+.diapo .caso-navegador img { display: block; width: 100%; height: auto; aspect-ratio: 1100 / 653; object-fit: cover; object-position: top; }
+.diapo .caso-texto { padding: 20px 4px 6px; }
+.carrusel-controles { display: flex; align-items: center; justify-content: center; gap: 14px; margin-top: 8px; }
+.carrusel-flecha {
+  width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; cursor: pointer;
+  background: rgba(255, 255, 255, .08); color: #fff; border: 1px solid var(--borde); transition: background .2s, transform .2s;
+}
+.carrusel-flecha:hover { background: rgba(255, 255, 255, .16); transform: scale(1.06); }
+.carrusel-puntos { display: flex; gap: 6px; flex-wrap: wrap; justify-content: center; }
+.carrusel-puntos button {
+  width: 9px; height: 9px; padding: 0; border-radius: 999px; border: 0; cursor: pointer;
+  background: rgba(255, 255, 255, .25); transition: width .3s, background .3s;
+}
+.carrusel-puntos button[aria-current="true"] { width: 26px; background: var(--oro); }
+.carrusel-puntos button::after { content: ""; display: block; margin: -17px; height: 44px; }

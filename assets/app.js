@@ -30,6 +30,10 @@
       var t = textos[el.getAttribute("data-t")];
       if (t !== undefined) el.textContent = t;
     });
+    document.querySelectorAll("[data-t-aria]").forEach(function (el) {
+      var t = textos[el.getAttribute("data-t-aria")];
+      if (t !== undefined) el.setAttribute("aria-label", t);
+    });
     document.title = textos["meta.titulo"];
     var actual = document.querySelector(".idioma-actual");
     if (actual) actual.textContent = NOMBRES[lang];
@@ -117,6 +121,51 @@
       });
     });
   });
+
+  /* ---------- Carrusel de webs ---------- */
+  var pista = document.querySelector(".carrusel-pista");
+  if (pista) {
+    var diapos = pista.querySelectorAll(".diapo");
+    var puntos = document.querySelectorAll(".carrusel-puntos button");
+    var actual = 0, pausa = false;
+    function marcar(i) {
+      actual = i;
+      puntos.forEach(function (p, k) { p.setAttribute("aria-current", k === i ? "true" : "false"); });
+    }
+    function ir(i) {
+      var n = diapos.length;
+      i = (i + n) % n;
+      pista.scrollTo({ left: diapos[i].offsetLeft - pista.offsetLeft, behavior: menosMovimiento ? "auto" : "smooth" });
+      marcar(i);
+    }
+    var temporizador = null;
+    pista.addEventListener("scroll", function () {
+      clearTimeout(temporizador);
+      temporizador = setTimeout(function () {
+        var i = Math.round(pista.scrollLeft / Math.max(1, pista.clientWidth));
+        marcar(Math.min(diapos.length - 1, Math.max(0, i)));
+      }, 80);
+    }, { passive: true });
+    document.querySelectorAll(".carrusel-flecha").forEach(function (b) {
+      b.addEventListener("click", function () { ir(actual + parseInt(b.getAttribute("data-dir"), 10)); });
+    });
+    puntos.forEach(function (p) {
+      p.addEventListener("click", function () { ir(parseInt(p.getAttribute("data-ir"), 10)); });
+    });
+    pista.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowRight") { e.preventDefault(); ir(actual + 1); }
+      if (e.key === "ArrowLeft") { e.preventDefault(); ir(actual - 1); }
+    });
+    var caja = pista.closest(".carrusel");
+    ["mouseenter", "focusin", "touchstart"].forEach(function (ev) { caja.addEventListener(ev, function () { pausa = true; }, { passive: true }); });
+    ["mouseleave", "focusout"].forEach(function (ev) { caja.addEventListener(ev, function () { pausa = false; }); });
+    marcar(0);
+    if (!menosMovimiento) {
+      setInterval(function () {
+        if (!pausa && !document.hidden) ir(actual + 1);
+      }, 5000);
+    }
+  }
 
   /* ---------- Estrellas de fondo ---------- */
   var lienzo = document.querySelector(".estrellas");

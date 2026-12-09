@@ -51,7 +51,7 @@ window.TEXTOS = {
     "webs.extra": "Además, he diseñado y programado la web de cada una de mis apps, como la de Hop Survival.",
     "nosotros.etiqueta": "Sobre mí",
     "nosotros.titulo": "Hola, soy José María",
-    "nosotros.texto": "Llevo más de 15 años creando apps. Empecé con Objective-C y Java, y hoy trabajo con Swift, SwiftUI, Kotlin y Jetpack Compose. Una de mis apps, JW Tools, superó el medio millón de descargas. Diseño y programo cada proyecto desde cero, con mimo y sin atajos.",
+    "nosotros.texto": "Llevo más de 15 años creando apps. Empecé con Objective-C y Java, y hoy trabajo con Swift, SwiftUI, Kotlin y Jetpack Compose. Contando todas mis apps, he conseguido más de medio millón de descargas en las tiendas de apps. Diseño y programo cada proyecto desde cero, con mimo y sin atajos.",
     "valor1.t": "100 % nativo",
     "valor1.d": "Swift y SwiftUI en Apple, Kotlin y Jetpack Compose en Android. Rápidas y fluidas en cada dispositivo.",
     "valor2.t": "Tu privacidad primero",
@@ -61,7 +61,13 @@ window.TEXTOS = {
     "contacto.titulo": "¿Hablamos?",
     "contacto.texto": "¿Tienes una idea de app o necesitas una web? Escríbeme y te responderé lo antes posible.",
     "contacto.boton": "Escríbeme",
-    "pie.texto": "Hecho con cariño en España."
+    "pie.texto": "Hecho con cariño en España.",
+    "web.plataforma": "Plataforma propia",
+    "web.tipoapp": "Web de app",
+    "web.crono": "Web de Crono Delivery, la plataforma de pedidos a domicilio sin comisiones para restaurantes, con su propio dominio.",
+    "web.app": "Web de la app con presentación, capturas, soporte y política de privacidad.",
+    "carrusel.ant": "Anterior",
+    "carrusel.sig": "Siguiente"
   },
   "en": {
     "meta.titulo": "José María Ortega · Titan Estudios · Apps and custom websites",
@@ -114,7 +120,7 @@ window.TEXTOS = {
     "webs.extra": "I have also designed and built the website of each of my apps, such as Hop Survival's.",
     "nosotros.etiqueta": "About me",
     "nosotros.titulo": "Hi, I'm José María",
-    "nosotros.texto": "I have been making apps for more than 15 years. I started with Objective-C and Java, and today I work with Swift, SwiftUI, Kotlin and Jetpack Compose. One of my apps, JW Tools, passed half a million downloads. I design and code every project from scratch, with care and no shortcuts.",
+    "nosotros.texto": "I have been making apps for more than 15 years. I started with Objective-C and Java, and today I work with Swift, SwiftUI, Kotlin and Jetpack Compose. Counting all my apps, I have reached more than half a million downloads on the app stores. I design and code every project from scratch, with care and no shortcuts.",
     "valor1.t": "100% native",
     "valor1.d": "Swift and SwiftUI on Apple, Kotlin and Jetpack Compose on Android. Fast and smooth on every device.",
     "valor2.t": "Privacy first",
@@ -124,7 +130,13 @@ window.TEXTOS = {
     "contacto.titulo": "Let's talk",
     "contacto.texto": "Have an app idea or need a website? Write to me and I'll reply as soon as possible.",
     "contacto.boton": "Email me",
-    "pie.texto": "Made with love in Spain."
+    "pie.texto": "Made with love in Spain.",
+    "web.plataforma": "My own platform",
+    "web.tipoapp": "App website",
+    "web.crono": "Website for Crono Delivery, the commission-free food ordering platform for restaurants, on its own domain.",
+    "web.app": "App website with an introduction, screenshots, support and privacy policy.",
+    "carrusel.ant": "Previous",
+    "carrusel.sig": "Next"
   },
   "fr": {
     "meta.titulo": "José María Ortega · Titan Estudios · Apps et sites web sur mesure",
@@ -177,7 +189,7 @@ window.TEXTOS = {
     "webs.extra": "J'ai aussi conçu et programmé le site de chacune de mes apps, comme celui de Hop Survival.",
     "nosotros.etiqueta": "À propos",
     "nosotros.titulo": "Bonjour, je suis José María",
-    "nosotros.texto": "Je crée des apps depuis plus de 15 ans. J'ai commencé avec Objective-C et Java, et aujourd'hui je travaille avec Swift, SwiftUI, Kotlin et Jetpack Compose. L'une de mes apps, JW Tools, a dépassé le demi-million de téléchargements. Je conçois et programme chaque projet de zéro, avec soin et sans raccourcis.",
+    "nosotros.texto": "Je crée des apps depuis plus de 15 ans. J'ai commencé avec Objective-C et Java, et aujourd'hui je travaille avec Swift, SwiftUI, Kotlin et Jetpack Compose. Toutes mes apps confondues, j'ai dépassé le demi-million de téléchargements sur les stores. Je conçois et programme chaque projet de zéro, avec soin et sans raccourcis.",
     "valor1.t": "100 % natif",
     "valor1.d": "Swift et SwiftUI chez Apple, Kotlin et Jetpack Compose sur Android. Rapides et fluides sur chaque appareil.",
     "valor2.t": "Votre vie privée d'abord",
@@ -187,7 +199,13 @@ window.TEXTOS = {
     "contacto.titulo": "On en parle ?",
     "contacto.texto": "Une idée d'app ou besoin d'un site web ? Écrivez-moi, je vous répondrai dès que possible.",
     "contacto.boton": "Écrivez-moi",
-    "pie.texto": "Fait avec amour en Espagne."
+    "pie.texto": "Fait avec amour en Espagne.",
+    "web.plataforma": "Ma propre plateforme",
+    "web.tipoapp": "Site d'app",
+    "web.crono": "Site de Crono Delivery, la plateforme de commande à domicile sans commissions pour les restaurants, avec son propre domaine.",
+    "web.app": "Site de l'app avec présentation, captures, assistance et politique de confidentialité.",
+    "carrusel.ant": "Précédent",
+    "carrusel.sig": "Suivant"
   },
   "it": {
     "meta.titulo": "José María Ortega · Titan Estudios · App e siti web su misura",
@@ -240,7 +258,7 @@ window.TEXTOS = {
     "webs.extra": "Ho anche progettato e programmato il sito di ciascuna delle mie app, come quello di Hop Survival.",
     "nosotros.etiqueta": "Chi sono",
     "nosotros.titulo": "Ciao, sono José María",
-    "nosotros.texto": "Creo app da più di 15 anni. Ho iniziato con Objective-C e Java, e oggi lavoro con Swift, SwiftUI, Kotlin e Jetpack Compose. Una delle mie app, JW Tools, ha superato il mezzo milione di download. Progetto e programmo ogni progetto da zero, con cura e senza scorciatoie.",
+    "nosotros.texto": "Creo app da più di 15 anni. Ho iniziato con Objective-C e Java, e oggi lavoro con Swift, SwiftUI, Kotlin e Jetpack Compose. Contando tutte le mie app, ho superato il mezzo milione di download negli store. Progetto e programmo ogni progetto da zero, con cura e senza scorciatoie.",
     "valor1.t": "100% nativo",
     "valor1.d": "Swift e SwiftUI su Apple, Kotlin e Jetpack Compose su Android. Veloci e fluide su ogni dispositivo.",
     "valor2.t": "Prima la tua privacy",
@@ -250,7 +268,13 @@ window.TEXTOS = {
     "contacto.titulo": "Parliamone",
     "contacto.texto": "Hai un'idea per un'app o ti serve un sito web? Scrivimi e ti risponderò il prima possibile.",
     "contacto.boton": "Scrivimi",
-    "pie.texto": "Fatto con amore in Spagna."
+    "pie.texto": "Fatto con amore in Spagna.",
+    "web.plataforma": "La mia piattaforma",
+    "web.tipoapp": "Sito di app",
+    "web.crono": "Sito di Crono Delivery, la piattaforma di ordini a domicilio senza commissioni per ristoranti, con il suo dominio.",
+    "web.app": "Sito dell'app con presentazione, screenshot, assistenza e informativa sulla privacy.",
+    "carrusel.ant": "Precedente",
+    "carrusel.sig": "Successivo"
   },
   "de": {
     "meta.titulo": "José María Ortega · Titan Estudios · Apps und individuelle Websites",
@@ -303,7 +327,7 @@ window.TEXTOS = {
     "webs.extra": "Außerdem habe ich die Website jeder meiner Apps gestaltet und programmiert, zum Beispiel die von Hop Survival.",
     "nosotros.etiqueta": "Über mich",
     "nosotros.titulo": "Hallo, ich bin José María",
-    "nosotros.texto": "Ich entwickle seit mehr als 15 Jahren Apps. Angefangen habe ich mit Objective-C und Java, heute arbeite ich mit Swift, SwiftUI, Kotlin und Jetpack Compose. Eine meiner Apps, JW Tools, hat über eine halbe Million Downloads erreicht. Jedes Projekt gestalte und programmiere ich von Grund auf – mit Sorgfalt und ohne Abkürzungen.",
+    "nosotros.texto": "Ich entwickle seit mehr als 15 Jahren Apps. Angefangen habe ich mit Objective-C und Java, heute arbeite ich mit Swift, SwiftUI, Kotlin und Jetpack Compose. Mit all meinen Apps zusammen habe ich mehr als eine halbe Million Downloads in den App Stores erreicht. Jedes Projekt gestalte und programmiere ich von Grund auf – mit Sorgfalt und ohne Abkürzungen.",
     "valor1.t": "100 % nativ",
     "valor1.d": "Swift und SwiftUI bei Apple, Kotlin und Jetpack Compose bei Android. Schnell und flüssig auf jedem Gerät.",
     "valor2.t": "Datenschutz zuerst",
@@ -313,7 +337,13 @@ window.TEXTOS = {
     "contacto.titulo": "Lass uns reden",
     "contacto.texto": "Du hast eine App-Idee oder brauchst eine Website? Schreib mir und ich antworte so schnell wie möglich.",
     "contacto.boton": "Schreib mir",
-    "pie.texto": "Mit Liebe in Spanien gemacht."
+    "pie.texto": "Mit Liebe in Spanien gemacht.",
+    "web.plataforma": "Eigene Plattform",
+    "web.tipoapp": "App-Website",
+    "web.crono": "Website von Crono Delivery, der provisionsfreien Bestellplattform für Restaurants, mit eigener Domain.",
+    "web.app": "App-Website mit Vorstellung, Screenshots, Support und Datenschutzerklärung.",
+    "carrusel.ant": "Zurück",
+    "carrusel.sig": "Weiter"
   },
   "ja": {
     "meta.titulo": "José María Ortega · Titan Estudios · アプリとオーダーメイドのウェブサイト",
@@ -366,7 +396,7 @@ window.TEXTOS = {
     "webs.extra": "Hop Survivalをはじめ、私のアプリの紹介サイトもすべて自分でデザインし、プログラムしています。",
     "nosotros.etiqueta": "自己紹介",
     "nosotros.titulo": "こんにちは、José Maríaです",
-    "nosotros.texto": "15年以上アプリを作り続けています。Objective-CとJavaから始め、今はSwift、SwiftUI、Kotlin、Jetpack Composeで開発しています。私のアプリのひとつ「JW Tools」は50万ダウンロードを超えました。どのプロジェクトも、ゼロから丁寧にデザインし、プログラムしています。",
+    "nosotros.texto": "15年以上アプリを作り続けています。Objective-CとJavaから始め、今はSwift、SwiftUI、Kotlin、Jetpack Composeで開発しています。これまでのアプリを合わせて、アプリストアで50万ダウンロードを超えました。どのプロジェクトも、ゼロから丁寧にデザインし、プログラムしています。",
     "valor1.t": "100%ネイティブ",
     "valor1.d": "AppleではSwiftとSwiftUI、AndroidではKotlinとJetpack Compose。どの端末でも速く、なめらかに。",
     "valor2.t": "プライバシー第一",
@@ -376,6 +406,12 @@ window.TEXTOS = {
     "contacto.titulo": "お気軽にどうぞ",
     "contacto.texto": "アプリのアイデアやウェブサイトのご相談など、お気軽にメールでご連絡ください。できるだけ早くお返事します。",
     "contacto.boton": "メールを送る",
-    "pie.texto": "スペインで心を込めて制作。"
+    "pie.texto": "スペインで心を込めて制作。",
+    "web.plataforma": "自社プラットフォーム",
+    "web.tipoapp": "アプリのサイト",
+    "web.crono": "手数料なしでレストランの注文を受けられる宅配プラットフォーム「Crono Delivery」のサイト。独自ドメインで運用。",
+    "web.app": "アプリの紹介、スクリーンショット、サポート、プライバシーポリシーをまとめたサイト。",
+    "carrusel.ant": "前へ",
+    "carrusel.sig": "次へ"
   }
 };
