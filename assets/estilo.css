@@ -139,13 +139,13 @@ h1, h2, h3 { margin: 0; font-family: var(--letra-titulo); letter-spacing: -.02em
   position: absolute; width: 22%; left: 39%; top: 39%; border-radius: 24%;
   box-shadow: 0 14px 30px rgba(0, 0, 0, .45);
   --r: min(185px, 40vw);
-  transform: rotate(calc(var(--a) * 45deg)) translate(var(--r)) rotate(calc(var(--a) * -45deg));
+  transform: rotate(calc(var(--a) * 40deg)) translate(var(--r)) rotate(calc(var(--a) * -40deg));
   animation: contragiro 60s linear infinite;
 }
 @keyframes girar { to { transform: rotate(360deg); } }
 @keyframes contragiro {
-  from { transform: rotate(calc(var(--a) * 45deg)) translate(var(--r)) rotate(calc(var(--a) * -45deg)); }
-  to { transform: rotate(calc(var(--a) * 45deg)) translate(var(--r)) rotate(calc(var(--a) * -45deg - 360deg)); }
+  from { transform: rotate(calc(var(--a) * 40deg)) translate(var(--r)) rotate(calc(var(--a) * -40deg)); }
+  to { transform: rotate(calc(var(--a) * 40deg)) translate(var(--r)) rotate(calc(var(--a) * -40deg - 360deg)); }
 }
 
 .bajar { position: absolute; left: 50%; bottom: 26px; translate: -50% 0; width: 28px; height: 46px; border: 2px solid rgba(255, 255, 255, .35); border-radius: 20px; }
